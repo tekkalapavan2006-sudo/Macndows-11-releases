@@ -75,17 +75,15 @@ flowchart LR
 
 ---
 
-## Controls & Shortcuts
+## Performance & Product Metrics
 
-| Action | Shortcut / Gesture |
-| :--- | :--- |
-| **Open / Focus / Minimize App** | `Left-Click` any dock icon |
-| **Launch New App Window** | `Shift + Click` any dock icon |
-| **Pin / Unpin & Customize Icon** | `Right-Click` icon → **Customize → Icon** (`Default`, `Mac Icon`, `Original`, or custom image) |
-| **Rearrange Dock Items** | `Drag & Drop` along the dock (or drag to **Recycle Bin** to unpin) |
-| **Keyboard Navigation** | `Ctrl + Alt + Shift + D`, then `Left` / `Right` / `Home` / `End` + `Enter` |
-| **Dock Glass & Auto-Hide** | Open **Settings → Dock** for blur, opacity, auto-hide, and Windows taskbar toggle |
-| **Folder Stacks & Previews** | Click **Downloads / Documents** stacks (`Right-Click → View As` for Fan / Grid / List) |
+| Metric | Target / Result | Engineering Impact |
+| :--- | :--- | :--- |
+| **Idle Memory Footprint** | `~30 MB RAM` | Lightweight native Win32/GDI+ & DWM layer with minimal background overhead |
+| **UI Frame Rate** | `60 FPS` | Smooth spring magnification, hover previews, and glass transitions |
+| **Installer Size** | `33.6 MB` | Self-contained Inno Setup 6 package with bundled icons and assets |
+| **System Safety** | `0` System Files Modified | Runs purely in user space (`%LOCALAPPDATA%`) with no UAC/admin prompt |
+| **Distribution Pipeline** | Full-Stack (`Render` + `GitHub`) | Automated registration, release CDN delivery, and verified install tracking |
 
 ---
 
