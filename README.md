@@ -89,6 +89,43 @@ flowchart LR
 
 ---
 
+## Engineering Highlights & Challenges Solved
+
+- **Zero-Flicker Windows 11 DWM Glass Composition:** Integrated Win32 Desktop Window Manager (DWM) Acrylic/Blur APIs with live opacity and blur-intensity controls so glass effects remain responsive across light, dark, and clear presets.
+- **Responsive Multi-Monitor Overflow Scaling:** Built dynamic icon and spacing recalculation so the dock stays centered and crisp across 1080p, 1440p, and 4K displays—even with 20+ active windows.
+- **Non-Invasive User-Space Architecture:** Runs completely alongside Windows Explorer without patching system DLLs or requiring administrator privileges, and uninstalls cleanly via **Windows Settings → Apps**.
+- **End-to-End Distribution & Attribution:** Connected a Render-hosted Node.js/Express portal to public GitHub Releases with cookie-backed install verification and an authenticated CSV-exportable admin dashboard.
+
+---
+
+## System Requirements
+
+| Requirement | Specification |
+| :--- | :--- |
+| **Operating System** | Windows 10 (1903+) or Windows 11 (64-bit) |
+| **Runtime** | .NET Framework 4.x (pre-installed on Windows 10/11) |
+| **Memory Footprint** | ~30 MB RAM idle |
+| **Permissions** | Standard user account (no administrator/UAC prompt required) |
+| **Uninstall** | Standard uninstall via **Windows Settings → Installed Apps → Macndows 11** |
+
+---
+
+## Roadmap
+
+- [x] **v1.0.0** — Liquid & Acrylic Glass Dock, Top Menu Bar, Control Center, Dynamic Island, Desktop Widgets, Launchpad, Solar/Aerial Wallpapers, and Public Download Portal
+- [ ] **v1.1.0** — Auto-updater check via GitHub Releases API & custom theme pack import/export
+- [ ] **v1.2.0** — Plugin SDK for community desktop widgets and dock applets
+
+---
+
+## Author & Connect
+
 <div align="center">
-  <sub>Built by <strong>CoderVerse (Pavan)</strong> · Not affiliated with Apple Inc. or Microsoft Corporation.</sub>
+  <p><strong>Built by Pavan Tekkala (CoderVerse)</strong></p>
+  <p>
+    <a href="https://macndows-11.onrender.com"><img src="https://img.shields.io/badge/Live%20Portal-macndows--11.onrender.com-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="Live Portal" /></a>
+    <a href="https://github.com/tekkalapavan2006-sudo"><img src="https://img.shields.io/badge/GitHub-tekkalapavan2006--sudo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:pavantekkala29@gmail.com"><img src="https://img.shields.io/badge/Email-pavantekkala29%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+  <sub>If you found this project impressive, consider giving it a ⭐ on GitHub! · Not affiliated with Apple Inc. or Microsoft Corporation.</sub>
 </div>
