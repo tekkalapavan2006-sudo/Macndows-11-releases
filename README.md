@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://macndows-11.onrender.com"><strong>Download Portal</strong></a> ·
-    <a href="https://github.com/tekkalapavan2006-sudo/Macndows-11/releases/latest"><strong>Latest Release (v1.0.0)</strong></a>
+    <a href="https://github.com/tekkalapavan2006-sudo/Macndows-11-releases/releases/latest"><strong>Latest Release (v1.0.0)</strong></a>
   </p>
 </div>
 
@@ -36,7 +36,7 @@
 
 ## How to Install
 
-1. Visit the **[Macndows 11 Download Portal](https://macndows-11.onrender.com)** (or grab the installer from **[GitHub Releases](https://github.com/tekkalapavan2006-sudo/Macndows-11/releases/latest)**).
+1. Visit the **[Macndows 11 Download Portal](https://macndows-11.onrender.com)** (or grab the installer from **[GitHub Releases](https://github.com/tekkalapavan2006-sudo/Macndows-11-releases/releases/latest)**).
 2. Run **`Macndows 11 Setup.exe`**.
    - Installs cleanly into `%LOCALAPPDATA%\Programs\Macndows 11` without requiring administrator rights.
 3. Launch **Macndows 11** from the installer finish screen, Start Menu, or Desktop shortcut.
